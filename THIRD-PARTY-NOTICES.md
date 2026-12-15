@@ -4,7 +4,7 @@
 
 Kazo Photo is under the MIT license ([LICENSE](LICENSE)). Its C# code, its iframe page
 (`src/Kazo.Photo/wwwroot/host/index.html`, `photocraft-page.css`) and its icon
-(`src/Kazo.Photo/wwwroot/icons/app.svg`, `store/icon.png`) are this repository's own work. The
+(`src/Kazo.Photo/wwwroot/icons/app.svg`, `store/icon.png`, document icons `src/Kazo.Photo/wwwroot/icons/files/`) are this repository's own work. The
 iframe proxy it uses (`craft-proxy.js`) belongs to Kazo OS (`Kazo.Os.AppSdk.Craft`, MIT).
 
 It bundles two third-party works: **PhotoCraft**, which brings its own third-party material, and a
