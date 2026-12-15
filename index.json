@@ -2,6 +2,11 @@
   "appId": "ca.kazo.photo",
   "versions": [
     {
+      "version": "0.2.3",
+      "path": "0.2.3/ca.kazo.photo-0.2.3.kazoapp",
+      "sha256": "e494289ac990bb9de091fd85d51cda856fcc5385ea0aacb6a2b8e7bc49156e39"
+    },
+    {
       "version": "0.2.1",
       "path": "0.2.1/ca.kazo.photo-0.2.1.kazoapp",
       "sha256": "5d7730e631116b2745602dd17a5e7006f9517a7c2085571e7e57ed497c11f7d5"
